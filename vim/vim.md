@@ -69,8 +69,7 @@ n/N next one or the last one
 - u撤销上一次的修改
 - ctrl+r重做上一次的修改(~u)
 
- 
-
+** <span style="color:red">只是修改，移动不能用这些命令</span> **
 ## <span style="color:blue">5.register</span>
 一个字符(a-z/0-9)对应一个寄存器
 - ":默认寄存器
@@ -124,5 +123,4 @@ delete,yank
 
 ## <span style="color:purple">2. :[range]normal{command} //normal命令的批量操作</span>
 
-**use % as range to conduct the whole lines**
 
